@@ -6,6 +6,14 @@ __pycache__/
 AGENTS.md
 checkin_auth.json
 checkin_tasks.json
+checkin_tasks_v2.json
 checkin_panel.log
 stderr.log
 docs/
+backup-all.sh
+bootstrap-recover.sh
+checkin-keepalive.sh
+deploy-ai-content-studio.sh
+supervisor-resolver.sh
+恢复演练手册.md
+服务器信息.md
