@@ -6,7 +6,6 @@ __pycache__/
 AGENTS.md
 checkin_auth.json
 checkin_tasks.json
-checkin_tasks_v2.json
 checkin_panel.log
 stderr.log
 docs/
